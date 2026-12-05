@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Finwert Advisors' PDF Toolkit — Every PDF tool, on your desktop</title>
+<link rel="stylesheet" href="style.css?v=16">
+</head>
+<body>
+
+<div class="lightdark-switch" style="display:none;">
+  <span class="dark-btn" id="btnSwitch"></span>
+</div>
+<header class="header-section bg-color-3">
+  <div class="header-bottom">
+    <div class="container-fluid">
+      <div class="header-wrapper">
+        <div class="logo">
+          <a href="../index.php">
+            <img class="dark" src="../assets/img/logo/logo.png" alt="Finwert">
+          </a>
+        </div>
+        <div class="menu-area">
+          <ul class="menu menu--style1">
+            <li><a href="../index.php">Home</a></li>
+            <li><a href="../about.php">About Us</a></li>
+            <li><a href="../services.php">Services</a></li>
+            <li><a href="../team.php">Team</a></li>
+            <li><a href="./" id="homeLink">PDF Tool</a></li>
+            <li><a href="../contact.php">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="header-bar d-lg-none header-bar--style1">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="homeView" class="home">
+  <section class="hero">
+    <h1>Every tool you need to work with PDFs, in one place</h1>
+    <p>Merge, split, compress, convert, rotate and organize — 100% offline.</p>
+  </section>
+
+  <section class="tool-grid" id="toolGrid">
+    <!-- category: organize -->
+    <button class="tool-card" data-tool="merge">
+      <div class="tool-icon organize" data-icon="ICON_MERGE"></div>
+      <div class="tool-name">Merge PDF</div>
+      <div class="tool-desc">Combine PDFs in the order you want</div>
+    </button>
+    <button class="tool-card" data-tool="split">
+      <div class="tool-icon organize" data-icon="ICON_SPLIT"></div>
+      <div class="tool-name">Split PDF</div>
+      <div class="tool-desc">Separate one page or a whole set</div>
+    </button>
+    <button class="tool-card" data-tool="remove">
+      <div class="tool-icon organize" data-icon="ICON_REMOVE"></div>
+      <div class="tool-name">Remove Pages</div>
+      <div class="tool-desc">Delete pages you don't need</div>
+    </button>
+    <button class="tool-card" data-tool="extract">
+      <div class="tool-icon organize" data-icon="ICON_EXTRACT"></div>
+      <div class="tool-name">Extract Pages</div>
+      <div class="tool-desc">Pull specific pages into a new file</div>
+    </button>
+    <button class="tool-card" data-tool="organize">
+      <div class="tool-icon organize" data-icon="ICON_ORGANIZE"></div>
+      <div class="tool-name">Organize PDF</div>
+      <div class="tool-desc">Reorder, rotate or delete pages visually</div>
+    </button>
+
+    <!-- category: optimize/edit -->
+    <button class="tool-card" data-tool="compress">
+      <div class="tool-icon edit" data-icon="ICON_COMPRESS"></div>
+      <div class="tool-name">Compress PDF</div>
+      <div class="tool-desc">Reduce file size, best effort</div>
+    </button>
+    <button class="tool-card" data-tool="rotate">
+      <div class="tool-icon edit" data-icon="ICON_ROTATE"></div>
+      <div class="tool-name">Rotate PDF</div>
+      <div class="tool-desc">Rotate every page or just some</div>
+    </button>
+    <button class="tool-card" data-tool="pagenumbers">
+      <div class="tool-icon edit" data-icon="ICON_PAGENUM"></div>
+      <div class="tool-name">Add Page Numbers</div>
+      <div class="tool-desc">Insert numbers in any position</div>
+    </button>
+    <button class="tool-card" data-tool="watermark">
+      <div class="tool-icon edit" data-icon="ICON_WATERMARK"></div>
+      <div class="tool-name">Watermark PDF</div>
+      <div class="tool-desc">Stamp text over every page</div>
+    </button>
+    <button class="tool-card" data-tool="redact">
+      <div class="tool-icon edit" data-icon="ICON_REDACT"></div>
+      <div class="tool-name">Redact PDF</div>
+      <div class="tool-desc">Permanently black out sensitive content</div>
+    </button>
+    <button class="tool-card" data-tool="lockpdf">
+      <div class="tool-icon edit" data-icon="ICON_LOCK"></div>
+      <div class="tool-name">Lock PDF</div>
+      <div class="tool-desc">Add a password so only you can open it</div>
+    </button>
+    <button class="tool-card" data-tool="unlockpdf">
+      <div class="tool-icon edit" data-icon="ICON_UNLOCK"></div>
+      <div class="tool-name">Unlock PDF</div>
+      <div class="tool-desc">Remove password protection you already know</div>
+    </button>
+    <button class="tool-card" data-tool="comparepdf">
+      <div class="tool-icon convert" data-icon="ICON_COMPARE"></div>
+      <div class="tool-name">Compare PDF</div>
+      <div class="tool-desc">See exactly what changed between two versions</div>
+    </button>
+    <button class="tool-card" data-tool="pdfeditor">
+      <div class="tool-icon edit" data-icon="ICON_EDIT_PDF"></div>
+      <div class="tool-name">Edit PDF</div>
+      <div class="tool-desc">Add text, draw, and highlight on any page</div>
+    </button>
+    <button class="tool-card" data-tool="html2pdf">
+      <div class="tool-icon convert" data-icon="ICON_HTML2PDF"></div>
+      <div class="tool-name">HTML to PDF</div>
+      <div class="tool-desc">Turn a saved local webpage file into a PDF</div>
+    </button>
+    <button class="tool-card" data-tool="createinvoice">
+      <div class="tool-icon organize" data-icon="ICON_INVOICE"></div>
+      <div class="tool-name">Create Invoice</div>
+      <div class="tool-desc">Fill in a form, see a live preview, get a PDF</div>
+    </button>
+    <button class="tool-card" data-tool="bulkinvoice">
+      <div class="tool-icon organize" data-icon="ICON_BULK_INVOICE"></div>
+      <div class="tool-name">Bulk Create Invoices</div>
+      <div class="tool-desc">One spreadsheet in, many invoice PDFs out</div>
+    </button>
+
+    <!-- category: convert -->
+    <button class="tool-card" data-tool="pdf2jpg">
+      <div class="tool-icon convert" data-icon="ICON_PDF2JPG"></div>
+      <div class="tool-name">PDF to JPG</div>
+      <div class="tool-desc">Export each page as an image</div>
+    </button>
+    <button class="tool-card" data-tool="img2pdf">
+      <div class="tool-icon convert" data-icon="ICON_IMG2PDF"></div>
+      <div class="tool-name">JPG/PNG to PDF</div>
+      <div class="tool-desc">Turn images into one PDF</div>
+    </button>
+    <button class="tool-card" data-tool="word2pdf">
+      <div class="tool-icon convert" data-icon="ICON_WORD2PDF"></div>
+      <div class="tool-name">Word to PDF</div>
+      <div class="tool-desc">Convert a .docx into a real, selectable PDF</div>
+    </button>
+    <button class="tool-card" data-tool="pdf2word">
+      <div class="tool-icon convert" data-icon="ICON_PDF2WORD"></div>
+      <div class="tool-name">PDF to Word</div>
+      <div class="tool-desc">Pull the text out into an editable .docx</div>
+    </button>
+    <button class="tool-card" data-tool="excel2pdf">
+      <div class="tool-icon convert" data-icon="ICON_EXCEL2PDF"></div>
+      <div class="tool-name">Excel to PDF</div>
+      <div class="tool-desc">Convert a spreadsheet into a real, printable PDF</div>
+    </button>
+    <button class="tool-card" data-tool="pdf2excel">
+      <div class="tool-icon convert" data-icon="ICON_PDF2EXCEL"></div>
+      <div class="tool-name">PDF to Excel</div>
+      <div class="tool-desc">Best-effort table extraction into a .xlsx</div>
+    </button>
+  </section>
+</main>
+
+<main id="toolView" class="tool-view" hidden>
+  <button class="back-btn" id="backBtn">&larr; All tools</button>
+  <h2 id="toolTitle"></h2>
+  <p id="toolSubtitle" class="tool-subtitle"></p>
+
+  <div id="dropZone" class="dropzone">
+    <div class="dropzone-icon" data-icon="ICON_UPLOAD"></div>
+    <div class="dropzone-text">Drag &amp; drop file(s) here, or <span class="link">choose from computer</span></div>
+    <input type="file" id="fileInput" hidden>
+  </div>
+
+  <div id="fileList" class="file-list"></div>
+  <div id="optionsPanel" class="options-panel" hidden></div>
+  <div id="thumbGrid" class="thumb-grid" hidden></div>
+
+  <button id="processBtn" class="process-btn" hidden>Process</button>
+  <div id="progressArea" class="progress-area" hidden>
+    <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+    <div id="progressLabel" class="progress-label">Working…</div>
+  </div>
+  <div id="resultArea" class="result-area" hidden></div>
+</main>
+
+<div id="docxStyleHost" style="display:none"></div>
+
+<footer class="footer">PDF Toolkit - a local, offline tool. Your files never leave this device.</footer>
+
+<script src="vendor/pdf-lib.min.js"></script>
+<script src="vendor/fontkit.min.js"></script>
+<script src="vendor/pdf.min.js"></script>
+<script src="vendor/jszip.min.js"></script>
+<script src="vendor/docx-preview.min.js"></script>
+<script>
+  // docx-preview and the docx-writer library both want the global name "docx" —
+  // rename docx-preview's export before loading the writer so both stay usable.
+  window.docxPreview = window.docx;
+  window.docx = undefined;
+</script>
+<script src="vendor/docx.iife.js"></script>
+<script src="vendor/xlsx.full.min.js"></script>
+<script src="vendor/tesseract.min.js"></script>
+<script>
+  // pdf.js worker (local, offline)
+  pdfjsLib.GlobalWorkerOptions.workerSrc = 'vendor/pdf.worker.min.js';
+</script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const headerBar = document.querySelector('.header-bar');
+    const menu = document.querySelector('.menu');
+    if (!headerBar || !menu) return;
+
+    headerBar.setAttribute('role', 'button');
+    headerBar.setAttribute('tabindex', '0');
+    headerBar.setAttribute('aria-label', 'Toggle menu');
+    headerBar.setAttribute('aria-expanded', 'false');
+
+    function closeMenu() {
+      headerBar.classList.remove('active');
+      menu.classList.remove('active');
+      headerBar.setAttribute('aria-expanded', 'false');
+    }
+
+    function toggleMenu() {
+      const isOpen = menu.classList.toggle('active');
+      headerBar.classList.toggle('active', isOpen);
+      headerBar.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    }
+
+    headerBar.addEventListener('click', toggleMenu);
+    headerBar.addEventListener('keydown', function (event) {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        toggleMenu();
+      }
+    });
+
+    menu.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', closeMenu);
+    });
+
+    document.addEventListener('click', function (event) {
+      if (!event.target.closest('.header-wrapper')) closeMenu();
+    });
+  });
+</script>
+<script src="icons.js?v=16"></script>
+<script src="app.js?v=16"></script>
+</body>
+</html>

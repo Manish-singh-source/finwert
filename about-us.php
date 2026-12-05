@@ -1252,7 +1252,7 @@ require __DIR__ . '/includes/header.php';
                         </div>
                         <!-- about thumb -->
                         <div class="vl-about-thumb-7 reveal image-anime">
-                            <img class="w-100" src="assets/img/finwert/about/about-main.png" alt="Finwert business consulting team">
+                            <img class="w-100" src="assets/img/myimage/abot.png" alt="Finwert advisors discussing business and financial strategy">
                         </div>
                     </div>
                 </div>
@@ -1296,8 +1296,8 @@ require __DIR__ . '/includes/header.php';
                                 </div>
 
                                 <div class="vl-account-thumb">
-                                    <img class="w-100" src="assets/img/finwert/about/about-small.png"
-                                        alt="">
+                                    <img class="w-100" src="assets/img/myimage/finwert_building_232x270.png"
+                                        alt="Finwert office building">
 
                                     <div class="content">
                                         <h4 class="title"><a href="team.php">150+ Professionals</a></h4>
@@ -1430,7 +1430,7 @@ require __DIR__ . '/includes/header.php';
                     <div class="single__work7">
                         <!-- thumb -->
                         <div class="single__work7-thumb image-anime">
-                            <img src="assets/img/myimage/03_Debt_Fundraising.jpg" alt="Debt financing strategy and fundraising support">
+                            <img src="assets/img/finwert/about/process-discovery1.png" alt="Debt financing strategy and fundraising support">
                             <!-- number -->
                             <div class="number">
                                 <span>04</span>
@@ -1714,135 +1714,29 @@ require __DIR__ . '/includes/header.php';
         <div class="container">
             <div class="finwert-about-wheel-heading">
                 <span>How We Show Up</span>
-                <h2 id="finwert-about-wheel-title">A better way to work with your finance partner</h2>
+                <h2 id="finwert-about-wheel-title">The strengths behind every Finwert partnership</h2>
             </div>
             <div class="finwert-about-wheel">
                 <div class="finwert-about-wheel-centre">
                     <span>FINWERT</span>
-                    <strong>Our<br>Promise</strong>
-                    <small>Built around your business</small>
+                    <strong>Core<br>Strengths</strong>
+                    <small>Built for your business</small>
                 </div>
                 <ol>
-                    <li style="--x:50%;--y:9%"><div class="finwert-about-orbit-content"><i class="fa-solid fa-fingerprint" aria-hidden="true"></i><span>Ownership<br>mindset</span></div></li>
-                    <li style="--x:79%;--y:21%"><div class="finwert-about-orbit-content"><i class="fa-solid fa-bolt" aria-hidden="true"></i><span>Prompt, clear<br>communication</span></div></li>
+                    <li style="--x:50%;--y:9%"><div class="finwert-about-orbit-content"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i><span>Integrated<br>expertise</span></div></li>
+                    <li style="--x:79%;--y:21%"><div class="finwert-about-orbit-content"><i class="fa-solid fa-award" aria-hidden="true"></i><span>Proven<br>experience</span></div></li>
                     <li style="--x:91%;--y:50%"><div class="finwert-about-orbit-content"><i class="fa-solid fa-lock" aria-hidden="true"></i><span>Confidentiality<br>by design</span></div></li>
-                    <li style="--x:79%;--y:79%"><div class="finwert-about-orbit-content"><i class="fa-solid fa-sliders" aria-hidden="true"></i><span>Support shaped<br>to your needs</span></div></li>
-                    <li style="--x:50%;--y:91%"><div class="finwert-about-orbit-content"><i class="fa-solid fa-arrows-up-down-left-right" aria-hidden="true"></i><span>Support that<br>scales with you</span></div></li>
-                    <li style="--x:21%;--y:79%"><div class="finwert-about-orbit-content"><i class="fa-solid fa-compass" aria-hidden="true"></i><span>Practical,<br>actionable advice</span></div></li>
-                    <li style="--x:9%;--y:50%"><div class="finwert-about-orbit-content"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i><span>Cross-functional<br>perspective</span></div></li>
-                    <li style="--x:21%;--y:21%"><div class="finwert-about-orbit-content"><i class="fa-solid fa-link" aria-hidden="true"></i><span>Relationships<br>built to last</span></div></li>
+                    <li style="--x:79%;--y:79%"><div class="finwert-about-orbit-content"><i class="fa-solid fa-microchip" aria-hidden="true"></i><span>Technology-driven<br>approach</span></div></li>
+                    <li style="--x:50%;--y:91%"><div class="finwert-about-orbit-content"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i><span>Pan-India<br>presence</span></div></li>
+                    <li style="--x:21%;--y:79%"><div class="finwert-about-orbit-content"><i class="fa-solid fa-users" aria-hidden="true"></i><span>Dedicated<br>team</span></div></li>
+                    <li style="--x:9%;--y:50%"><div class="finwert-about-orbit-content"><i class="fa-solid fa-handshake" aria-hidden="true"></i><span>Client-centric<br>philosophy</span></div></li>
+                    <li style="--x:21%;--y:21%"><div class="finwert-about-orbit-content"><i class="fa-solid fa-fingerprint" aria-hidden="true"></i><span>Ownership<br>mindset</span></div></li>
                 </ol>
             </div>
-            <p class="finwert-about-wheel-note">Thoughtful advice, dependable execution and a team that stays accountable.</p>
+            <p class="finwert-about-wheel-note">Connected expertise, proven leadership, and a team that stays accountable.</p>
         </div>
     </section>
     <!--================= About strengths section end =================-->
-
-     <!--================= solution section start =================-->
-       <!--================= solution section start =================-->
-        <section class="vkl-gray-bg-28 pt-100 pb-70">
-            <div class="container">
-                <div class="row">
-                    <div class="col-xl-6 col-lg-6 mb-30">
-                        <div class="vl-solution-wrap2">
-                            <!-- section title -->
-                            <div class="vl-section-title vl-section-title-2 mb-48">
-                                <!-- title -->
-                                <h4 class="sub-title" data-sal="slide-up" data-sal-duration="1100" data-sal-delay="100"
-                                    data-sal-easing="ease-in-out"> <span><img
-                                            src="assets/img/businessconsulting2/icon/sub-title2.1.svg" alt=""></span>
-                                     Our Core Strengths</h4>
-                                <h2 class="title text-anime-style-3 pt-18">Why Businesses Choose
-Finwert</h2>
-                            </div>
-                            <!-- thumb -->
-                            <div class="vl-solution-thumb2 image-anime">
-                                <img src="assets/img/myimage/core.png" alt="">
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-xl-6 col-lg-6 mb-30" data-sal="slide-left" data-sal-duration="1100"
-                        data-sal-delay="100" data-sal-easing="ease-in-out">
-                        <!-- single box -->
-                        <div class="solution__wrapbox2">
-                            <div class="solution__wrapbox2-num">
-                                <span>01</span>
-                            </div>
-                            <div class="solution__wrapbox2-content">
-                                <h4 class="title">Integrated Expertise</h4>
-                                <p class="para">Unified finance, 
-accounting, and legal 
-solutions under one 
-umbrella.</p>
-                            </div>
-                        </div>
-
-                        <!-- single box -->
-                        <div class="solution__wrapbox2">
-                            <div class="solution__wrapbox2-num">
-                                <span>02</span>
-                            </div>
-                            <div class="solution__wrapbox2-content">
-                                <h4 class="title">Proven Experience</h4>
-                                <p class="para">Over 15 years of cross-
-industry financial 
-leadership.</p>
-                            </div>
-                        </div>
-
-                        <!-- single box -->
-                        <div class="solution__wrapbox2">
-                            <div class="solution__wrapbox2-num">
-                                <span>03</span>
-                            </div>
-                            <div class="solution__wrapbox2-content">
-                                <h4 class="title">Technology-Driven 
-Approach</h4>
-                                <p class="para">Advanced automation 
-and digital finance tools 
-for precision.</p>
-                            </div>
-                        </div>
-
-                        <!-- single box -->
-                        <div class="solution__wrapbox2">
-                            <div class="solution__wrapbox2-num">
-                                <span>04</span>
-                            </div>
-                            <div class="solution__wrapbox2-content">
-                                <h4 class="title">Pan-India Presence</h4>
-                                <p class="para">Offices in Mumbai and 
-Bangalore serving clients 
-nationwide.</p>
-                            </div>
-                        </div>
-                         <div class="solution__wrapbox2">
-                            <div class="solution__wrapbox2-num">
-                                <span>05</span>
-                            </div>
-                            <div class="solution__wrapbox2-content">
-                                <h4 class="title">Dedicated Team</h4>
-                                <p class="para">150+ experienced team members, including CAs, CSs, and analysts.</p>
-                            </div>
-                        </div>
-                         <div class="solution__wrapbox2">
-                            <div class="solution__wrapbox2-num">
-                                <span>06</span>
-                            </div>
-                            <div class="solution__wrapbox2-content">
-                                <h4 class="title">Client-Centric Philosophy</h4>
-                                <p class="para">Solutions tailored for 
-measurable results and 
-trusted partnerships.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!--================= solution section End =================-->
-        <!--================= solution section End =================-->
 
     <!--================= Team section start =================-->
     <section class="finwert-team-grid-section pt-100 pb-100">
@@ -1924,11 +1818,11 @@ trusted partnerships.</p>
                     <!-- single service slide -->
                     <div class="swiper-slide">
                         <!-- single service item -->
-                        <div class="team__wrap7" data-team-name="Vikesh Agrawal" data-team-role="Partner" data-team-bio="Vikesh partners with founders and startups as a Virtual CFO, guiding them through financial planning, fundraising, investor relations, and compliance from incorporation through IPO readiness. With more than 10 years of experience across startups, manufacturing, retail, and infrastructure, he provides end-to-end financial oversight across listed and unlisted companies." data-team-image="https://finwert.com/my-images/team/Vikesh1.png" data-team-linkedin="https://www.linkedin.com/in/vikesh-agrawal-a5b62785?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android">
+                        <div class="team__wrap7" data-team-name="Vikesh Agrawal" data-team-role="Partner" data-team-bio="Vikesh partners with founders and startups as a Virtual CFO, guiding them through financial planning, fundraising, investor relations, and compliance from incorporation through IPO readiness. With more than 10 years of experience across startups, manufacturing, retail, and infrastructure, he provides end-to-end financial oversight across listed and unlisted companies." data-team-image="assets/img/myimage/vikesh.png" data-team-linkedin="https://www.linkedin.com/in/vikesh-agrawal-a5b62785?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android">
                             <!-- thumb -->
                             <div class="team__wrap7-thumb-bg">
                                 <div class="team__wrap7-thumb">
-                                    <img src="https://finwert.com/my-images/team/Vikesh1.png" alt="Vikesh Agrawal">
+                                    <img src="assets/img/myimage/vikesh.png" alt="Vikesh Agrawal">
                                     <!-- social -->
                                     <div class="team__wrap7-thumb-social">
                                         <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
@@ -1953,17 +1847,20 @@ trusted partnerships.</p>
                     <!-- single service slide -->
                     <?php
                     $aboutLeadershipTeam = [
-                        ['Tarun Kumar Rawat', 'Head, Central GST / Indirect Taxation', 'A Chartered Accountant with over 7 years of specialized experience in GST compliance, litigation and indirect tax advisory, Tarun leads Finwert\'s central GST function. His work spans departmental audits, GST notices, return filing, refunds, due diligence and GST impact analysis.', 'assets/img/myimage/pepole.png', 'https://www.linkedin.com/in/tarun-kumar-rawat-9060aa165/'],
-                        ['CA Rohit Jangid', 'Lead, Finance & CFO Advisory', 'A Chartered Accountant with strong cross-functional expertise, Rohit leads Finwert\'s startup vertical across D2C, fintech and SaaS. His experience spans CFO advisory, cross-border acquisitions, fundraising, investor relations, internal controls, HR and payroll management.', 'assets/img/myimage/pepole.png', 'https://www.linkedin.com/in/ca-rohitjangid-b3ab1317b'],
-                        ['Rohit Runthalla', 'Lead, Startup Finance, MIS & Investor Reporting', 'Rohit leads end-to-end corporate finance engagements from Mumbai, focusing on the financial narratives that matter to investors and management. His work connects daily finance operations with the reporting rigor growing companies need.', 'assets/img/myimage/pepole.png', 'https://www.linkedin.com/in/rohitrunthala-349ab6a8'],
-                        ['Kapil Pandey', 'Lead, Startup Finance, MIS & Investor Reporting', 'Kapil leads client delivery at Finwert, ensuring engagements are completed on time without compromising accuracy. His expertise in GST, income taxation and MIS reporting brings structure to complex, fast-moving client accounts.', 'assets/img/myimage/pepole.png', 'https://www.linkedin.com/in/kapilpandey-122148160'],
-                        ['Shri Ram (Shriram Mundra)', 'Lead, Accounts & MIS', 'A Chartered Accountant leading Accounts, Revenue and MIS engagements from Bengaluru, Shri Ram combines strong financial analysis with effective team leadership across statutory compliance and finance operations.', 'assets/img/myimage/pepole.png', 'https://www.linkedin.com/in/shrirammundra'],
-                        ['Yashesh H. Gosher', 'Controllership Lead', 'With over 15 years of experience, including close to a decade at S.R. Batliboi & Associates (EY), Yashesh brings Big Four rigor to accounts, compliance, reporting and finance process automation.', 'assets/img/myimage/pepole.png', 'https://www.linkedin.com/in/yasheshgosher-9568a110b'],
-                        ['Nitesh Karwa', 'Head, Company Secretarial & ROC Compliance', 'With close to 11 years of experience as a company secretary and legal manager, Nitesh leads Finwert\'s central CS and ROC function, guiding founders through governance and regulatory requirements.', 'assets/img/myimage/pepole.png', 'https://www.linkedin.com/in/niteshkarwa-0751a781'],
-                        ['Hemant Saini', 'Multi-Location Project Lead', 'A Chartered Accountant experienced in managing projects across multiple locations, Hemant brings hands-on expertise in taxation, accounting and company law compliance to diverse client engagements.', 'assets/img/myimage/pepole.png', 'https://www.linkedin.com/in/ca-hemantsaini-88b02a169'],
-                        ['Ripen Gala', 'Lead, Finance & CFO Advisory', 'A Chartered Accountant with 7+ years of experience, Ripen supports startups and larger organisations through cross-border finance, fundraising, due diligence, financial modelling and finance automation.', 'assets/img/myimage/pepole.png', 'https://www.linkedin.com/in/ripengala-827a2b96'],
-                        ['Megha Agrawal', 'Lead, Taxation & Audit', 'With over 7 years of experience in audit, taxation and financial compliance, Megha leads end-to-end engagements covering ITR filings, assessments, GST and TDS compliance while mentoring a growing team.', 'assets/img/myimage/pepole.png', 'https://www.linkedin.com/in/meghaagrawal-941232139'],
+                        ['Tarun Kumar Rawat', 'Head, Central GST / Indirect Taxation', 'A Chartered Accountant with over 7 years of specialized experience in GST compliance, litigation and indirect tax advisory, Tarun leads Finwert\'s central GST function. His work spans departmental audits, GST notices, return filing, refunds, due diligence and GST impact analysis.', 'assets/img/myimage/Tarun Rawat.jpeg', 'https://www.linkedin.com/in/tarun-kumar-rawat-9060aa165/'],
+                        ['CA Rohit Jangid', 'Lead, Finance & CFO Advisory', 'A Chartered Accountant with strong cross-functional expertise, Rohit leads Finwert\'s startup vertical across D2C, fintech and SaaS. His experience spans CFO advisory, cross-border acquisitions, fundraising, investor relations, internal controls, HR and payroll management.', 'assets/img/myimage/Rohit Jangid.png', 'https://www.linkedin.com/in/ca-rohitjangid-b3ab1317b'],
+                        ['Rohit Runthalla', 'Lead, Startup Finance, MIS & Investor Reporting', 'Rohit leads end-to-end corporate finance engagements from Mumbai, focusing on the financial narratives that matter to investors and management. His work connects daily finance operations with the reporting rigor growing companies need.', 'assets/img/myimage/Rohit Runthalla.jpeg', 'https://www.linkedin.com/in/rohitrunthala-349ab6a8'],
+                        ['Kapil Pandey', 'Lead, Startup Finance, MIS & Investor Reporting', 'Kapil leads client delivery at Finwert, ensuring engagements are completed on time without compromising accuracy. His expertise in GST, income taxation and MIS reporting brings structure to complex, fast-moving client accounts.', 'assets/img/myimage/Kapil Pandey.jpeg', 'https://www.linkedin.com/in/kapilpandey-122148160'],
+                        ['Shri Ram (Shriram Mundra)', 'Lead, Accounts & MIS', 'A Chartered Accountant leading Accounts, Revenue and MIS engagements from Bengaluru, Shri Ram combines strong financial analysis with effective team leadership across statutory compliance and finance operations.', 'assets/img/myimage/Shriram.jpeg', 'https://www.linkedin.com/in/shrirammundra'],
+                        ['Yashesh H. Gosher', 'Controllership Lead', 'With over 15 years of experience, including close to a decade at S.R. Batliboi & Associates (EY), Yashesh brings Big Four rigor to accounts, compliance, reporting and finance process automation.', 'assets/img/myimage/Yashesh Gosher.jpeg', 'https://www.linkedin.com/in/yasheshgosher-9568a110b'],
+                        ['Nitesh Karwa', 'Head, Company Secretarial & ROC Compliance', 'With close to 11 years of experience as a company secretary and legal manager, Nitesh leads Finwert\'s central CS and ROC function, guiding founders through governance and regulatory requirements.', 'assets/img/myimage/Nitesh Karwa.jpeg', 'https://www.linkedin.com/in/niteshkarwa-0751a781'],
+                        ['Hemant Saini', 'Multi-Location Project Lead', 'A Chartered Accountant experienced in managing projects across multiple locations, Hemant brings hands-on expertise in taxation, accounting and company law compliance to diverse client engagements.', 'assets/img/myimage/Hemant Saini.jpeg', 'https://www.linkedin.com/in/ca-hemantsaini-88b02a169'],
+                        ['Ripen Gala', 'Lead, Finance & CFO Advisory', 'A Chartered Accountant with 7+ years of experience, Ripen supports startups and larger organisations through cross-border finance, fundraising, due diligence, financial modelling and finance automation.', 'assets/img/myimage/Ripen Gala.jpeg', 'https://www.linkedin.com/in/ripengala-827a2b96'],
+                        ['Megha Agrawal', 'Lead, Taxation & Audit', 'With over 7 years of experience in audit, taxation and financial compliance, Megha leads end-to-end engagements covering ITR filings, assessments, GST and TDS compliance while mentoring a growing team.', 'assets/img/myimage/Megha Agrawal.jpeg', 'https://www.linkedin.com/in/meghaagrawal-941232139'],
                     ];
+                    // Show Megha immediately after the partner profiles in the carousel.
+                    $meghaProfile = array_pop($aboutLeadershipTeam);
+                    array_unshift($aboutLeadershipTeam, $meghaProfile);
                     foreach ($aboutLeadershipTeam as [$memberName, $memberRole, $memberBio, $memberImage, $memberLinkedin]):
                     ?>
                         <div class="swiper-slide">

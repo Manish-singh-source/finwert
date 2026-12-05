@@ -3,47 +3,47 @@ $finwertServices = [
     'startup-solutions' => [
         'title' => 'Startup Solutions',
         'short' => 'Finance, compliance, and setup support for early-stage companies.',
-        'image' => 'assets/img/myimage/01_Startup_Solutions.jpg',
+        'image' => 'assets/img/myimage/01_startup_solutions_304x150.png',
     ],
     'virtual-cfo' => [
         'title' => 'Virtual CFO Services',
         'short' => 'CFO-level finance guidance, planning, controls, MIS, compliance, and decision support without building a full internal CFO office.',
-        'image' => 'assets/img/myimage/02_Virtual_CFO_Services.png',
+        'image' => 'assets/img/myimage/02_virtual_cfo_304x150.png',
     ],
     'debt-fundraising' => [
         'title' => 'Debt Financing',
         'short' => 'Structured debt support for working capital, expansion, acquisition, and project financing needs.',
-        'image' => 'assets/img/myimage/03_Debt_Fundraising.png',
+        'image' => 'assets/img/myimage/03_debt_financing_304x150.png',
     ],
     'growth-capital' => [
         'title' => 'Capital Market, Fundraising & IPO Advisory',
         'short' => 'Strategic capital raising, equity fundraising, debt financing, IPO readiness, and capital structure advisory for scaling companies.',
-        'image' => 'assets/img/myimage/04_Growth_Capital_Fundraising.jpg',
+        'image' => 'assets/img/myimage/04_capital_market_ipo_304x150.png',
     ],
     'accounting-financial' => [
         'title' => 'Accounting & Financial Services',
         'short' => 'End-to-end finance and accounting solutions for cleaner books and better reporting.',
-        'image' => 'assets/img/myimage/05_Accounting_Financial_Services.jpg',
+        'image' => 'assets/img/myimage/05_accounting_304x150.png',
     ],
     'due-diligence' => [
         'title' => 'Due Diligence',
         'short' => 'Risk review and financial analysis for transactions, investments, and business decisions.',
-        'image' => 'assets/img/myimage/06_Due_Diligence.jpg',
+        'image' => 'assets/img/myimage/06_due_diligence_304x150.png',
     ],
     'legal-secretarial' => [
         'title' => 'Legal & Secretarial Services',
         'short' => 'Company incorporation, secretarial support, and governance-related coordination.',
-        'image' => 'assets/img/myimage/07_Legal_Secretarial_Services.jpg',
+        'image' => 'assets/img/myimage/07_legal_services_304x150.png',
     ],
     'tax-advisory' => [
         'title' => 'Tax Advisory Services',
         'short' => 'Tax planning and advisory support to help businesses navigate taxation complexity.',
-        'image' => 'assets/img/myimage/08_Tax_Advisory_Services.jpg',
+        'image' => 'assets/img/myimage/08_tax_advisory_304x150.png',
     ],
     'corporate' => [
         'title' => 'Corporate Services',
         'short' => 'Strategic guidance and digital solutions for corporate finance and business goals.',
-        'image' => 'assets/img/myimage/09_Corporate_Services.jpg',
+        'image' => 'assets/img/myimage/09_corporate_services_304x150.png',
     ],
 ];
 $finwertServiceLinks = [
@@ -473,7 +473,7 @@ require __DIR__ . '/includes/header.php';
                             <div class="vl-about-item-thumb vl-about-item-thumb-6 mb-20">
                                 <a class="vl-clip-anim br-16 image-anime" href="#">
                                     <img class="vl-anim-img w-100" data-animate="true"
-                                        src="assets/img/myimage/h1.png" alt="Business finance advisory">
+                                        src="assets/img/myimage/home-ab.png" alt="Business finance advisory">
                                 </a>
                             </div>
                             <!-- counter box area -->
@@ -499,7 +499,7 @@ require __DIR__ . '/includes/header.php';
                                 <div class="col-xl-6 col-md-6">
                                     <!-- about sm thumb -->
                                     <div class="vl-about-thumb-sm-2 reveal image-anime mb-30">
-                                        <img class="w-100" src="assets/img/myimage/h2.png"
+                                        <img class="w-100" src="assets/img/myimage/home-ab1.png"
                                             alt="Financial planning and analysis">
                                     </div>
                                 </div>

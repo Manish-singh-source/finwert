@@ -37,19 +37,7 @@ require __DIR__ . '/includes/header.php';
             </div>
             <div class="cfo-duty-layout">
                 <div class="cfo-diagram-sticky">
-                    <div class="cfo-wheel">
-                        <div class="cfo-wheel-centre"><span>FINWERT</span><strong>Virtual<br>CFO</strong><small>Your finance partner</small></div>
-                        <ol>
-                            <li style="--x:50%;--y:9%"><i class="fa-solid fa-gears" aria-hidden="true"></i><span>Accounting<br>systems</span></li>
-                            <li style="--x:79%;--y:21%"><i class="fa-solid fa-money-bill-transfer" aria-hidden="true"></i><span>Cash-flow<br>forecasts</span></li>
-                            <li style="--x:91%;--y:50%"><i class="fa-solid fa-calculator" aria-hidden="true"></i><span>Budget<br>reviews</span></li>
-                            <li style="--x:79%;--y:79%"><i class="fa-solid fa-file-invoice-dollar" aria-hidden="true"></i><span>Receivables<br>&amp; payables</span></li>
-                            <li style="--x:50%;--y:91%"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i><span>Risk<br>assessment</span></li>
-                            <li style="--x:21%;--y:79%"><i class="fa-solid fa-chart-line" aria-hidden="true"></i><span>Financial<br>projections</span></li>
-                            <li style="--x:9%;--y:50%"><i class="fa-solid fa-seedling" aria-hidden="true"></i><span>Growth<br>planning</span></li>
-                            <li style="--x:21%;--y:21%"><i class="fa-solid fa-folder-open" aria-hidden="true"></i><span>Accounting<br>records</span></li>
-                        </ol>
-                    </div>
+                    <img class="cfo-diagram-image" src="assets/img/myimage/FinWert%20Virtual%20CFO%20Infographic.png" alt="FinWert Virtual CFO services infographic">
                     <p class="cfo-diagram-note">One connected view of your business finances.</p>
                 </div>
                 <div class="cfo-accordion cfo-duty-accordion">

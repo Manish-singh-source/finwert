@@ -4,63 +4,63 @@ $finwertServices = [
     'startup-solutions' => [
         'title' => 'Startup Solutions',
         'short' => 'Finance, compliance, and setup support for early-stage companies.',
-        'thumb' => 'assets/img/myimage/startup-solutions-overview.png',
+        'thumb' => 'assets/img/myimage/s1.png',
         'icon' => 'assets/img/corporateconsulting/icon/vl-service-icon-5.3.png',
         'stage' => 'Incorporation and early growth',
     ],
     'virtual-cfo' => [
         'title' => 'Virtual CFO Services',
         'short' => 'CFO-level finance guidance, planning, controls, MIS, compliance, and decision support without building a full internal CFO office.',
-        'thumb' => 'assets/img/myimage/02_Virtual_CFO_Services.png',
+        'thumb' => 'assets/img/myimage/s2.png',
         'icon' => 'assets/img/corporateconsulting/icon/vl-service-icon-5.1.png',
         'stage' => 'Growth and scaling',
     ],
     'debt-fundraising' => [
         'title' => 'Debt Financing',
         'short' => 'Structured debt support for working capital, expansion, acquisition, and project financing needs.',
-        'thumb' => 'assets/img/myimage/03_Debt_Fundraising.png',
+        'thumb' => 'assets/img/myimage/s3.png',
         'icon' => 'assets/img/corporateconsulting/icon/vl-service-icon-5.2.png',
         'stage' => 'Working capital and expansion',
     ],
     'growth-capital' => [
         'title' => 'Capital Market, Fundraising & IPO Advisory',
         'short' => 'Strategic capital raising, equity fundraising, debt financing, IPO readiness, and capital structure advisory for scaling companies.',
-        'thumb' => 'assets/img/myimage/04_Growth_Capital_Fundraising.jpg',
+        'thumb' => 'assets/img/myimage/s4.png',
         'icon' => 'assets/img/corporateconsulting/icon/vl-service-icon-5.3.png',
         'stage' => 'Scaling, pre-IPO, and listing readiness',
     ],
     'accounting-financial' => [
         'title' => 'Accounting & Financial Services',
         'short' => 'End-to-end finance and accounting solutions for cleaner books and better reporting.',
-        'thumb' => 'assets/img/myimage/05_Accounting_Financial_Services.jpg',
+        'thumb' => 'assets/img/myimage/s5.png',
         'icon' => 'assets/img/corporateconsulting/icon/vl-service-icon-5.4.png',
         'stage' => 'Recurring finance operations',
     ],
     'due-diligence' => [
         'title' => 'Due Diligence',
         'short' => 'Risk review and financial analysis for transactions, investments, and business decisions.',
-        'thumb' => 'assets/img/myimage/06_Due_Diligence.jpg',
+        'thumb' => 'assets/img/myimage/s6.png',
         'icon' => 'assets/img/corporateconsulting/icon/vl-service-icon-5.1.png',
         'stage' => 'Transactions and decision support',
     ],
     'legal-secretarial' => [
         'title' => 'Legal & Secretarial Services',
         'short' => 'Company incorporation, secretarial support, and governance-related coordination.',
-        'thumb' => 'assets/img/myimage/07_Legal_Secretarial_Services.jpg',
+        'thumb' => 'assets/img/myimage/s7.png',
         'icon' => 'assets/img/corporateconsulting/icon/vl-service-icon-5.2.png',
         'stage' => 'Incorporation, governance, and compliance',
     ],
     'tax-advisory' => [
         'title' => 'Tax Advisory Services',
         'short' => 'Tax planning and advisory support to help businesses navigate taxation complexity.',
-        'thumb' => 'assets/img/myimage/08_Tax_Advisory_Services.jpg',
+        'thumb' => 'assets/img/myimage/s8.png',
         'icon' => 'assets/img/corporateconsulting/icon/vl-service-icon-5.4.png',
         'stage' => 'Compliance and advisory',
     ],
     'corporate' => [
         'title' => 'Corporate Services',
         'short' => 'Strategic guidance and digital solutions for corporate finance and business goals.',
-        'thumb' => 'assets/img/myimage/09_Corporate_Services.png',
+        'thumb' => 'assets/img/myimage/s9.png',
         'icon' => 'assets/img/corporateconsulting/icon/vl-service-icon-5.3.png',
         'stage' => 'Corporate finance and business support',
     ],
@@ -144,6 +144,64 @@ $serviceLinks = [
     .services-title .sub-title i::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
     .services-title h2 { margin: 0; color: #061f58; font-size: 42px; font-weight: 700; line-height: 1.28; }
     .services-title p { margin: 18px 0 0; color: #516173; font-size: 17px; line-height: 1.85; }
+    /* Service directory: an editorial layout in place of the image cards. */
+    .service-directory-layout {
+        display: grid;
+        grid-template-columns: 280px minmax(0, 1fr);
+        gap: 42px;
+        align-items: start;
+    }
+    .service-directory-nav {
+        position: sticky;
+        top: 112px;
+        padding: 20px 0 16px 24px;
+        border-left: 2px solid #dce7f4;
+    }
+    .service-directory-nav .nav-label {
+        display: inline-flex;
+        align-items: center;
+        min-height: 34px;
+        margin: -20px 0 15px -25px;
+        padding: 0 13px 0 15px;
+        border: 1px solid #b9d9f8;
+        border-radius: 0 18px 18px 0;
+        background: #fff;
+        box-shadow: 0 7px 18px rgba(18, 75, 139, .08);
+        color: #0878e8;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: .13em;
+        text-transform: uppercase;
+    }
+    .service-directory-nav a {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 11px 0;
+        color: #627187;
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 1.4;
+        transition: color .2s ease, transform .2s ease;
+    }
+    .service-directory-nav a::before { content: ""; width: 7px; height: 7px; flex: 0 0 7px; border-top: 1.5px solid currentColor; border-right: 1.5px solid currentColor; transform: rotate(45deg); }
+    .service-directory-nav a:hover { color: #061f58; transform: translateX(5px); }
+    .service-directory-panels { display: grid; gap: 22px; }
+    .service-panel { scroll-margin-top: 110px; overflow: hidden; border: 1px solid #e2ebf5; background: #fff; box-shadow: 0 12px 34px rgba(14, 51, 98, .06); transition: transform .25s ease, box-shadow .25s ease; }
+    .service-panel:hover { transform: translateY(-4px); box-shadow: 0 20px 42px rgba(14, 51, 98, .12); }
+    .service-panel-head { display: flex; align-items: center; gap: 18px; min-height: 96px; padding: 18px 30px; background: linear-gradient(105deg, #0a4b9a, #167ed5); color: #fff; }
+    .service-panel-number { display: inline-flex; width: 44px; height: 44px; flex: 0 0 44px; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,.42); border-radius: 50%; background: rgba(4, 44, 102, .2); box-shadow: inset 0 0 0 5px rgba(255,255,255,.06); color: #fff; font-size: 12px; font-weight: 700; letter-spacing: .08em; }
+    .service-panel-head h3 { flex: 1; margin: 0; color: #fff; font-size: 25px; font-weight: 600; line-height: 1.3; }
+    .service-panel-icon { position: relative; display: inline-flex; width: 52px; height: 52px; align-items: center; justify-content: center; padding: 10px; border: 1px solid rgba(255,255,255,.5); border-radius: 50%; background: rgba(255,255,255,.1); }
+    .service-panel-icon::before { content: ""; position: absolute; inset: 4px; border: 1px solid rgba(255,255,255,.2); border-radius: 50%; }
+    .service-panel-icon img { position: relative; z-index: 1; max-width: 25px; max-height: 25px; filter: brightness(0) invert(1); }
+    .service-panel-body { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(220px, .8fr); gap: 32px; padding: 29px 30px 31px; background: linear-gradient(135deg, #fff 0%, #f5faff 100%); }
+    .service-panel-body p { margin: 0; color: #455971; font-size: 15px; line-height: 1.8; }
+    .service-panel-meta { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 13px; padding-left: 28px; border-left: 1px solid #dbe7f3; }
+    .service-panel-meta span { color: #168cff; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .service-panel-meta a { display: inline-flex; align-items: center; gap: 9px; color: #061f58; font-size: 14px; font-weight: 700; }
+    .service-panel-meta a::after { content: "→"; font-size: 18px; transition: transform .2s ease; }
+    .service-panel-meta a:hover::after { transform: translateX(4px); }
     .service-directory-card {
         position: relative;
         display: flex;
@@ -289,7 +347,9 @@ $serviceLinks = [
         border: 1px solid #e1eaf5;
         border-radius: 8px;
         background: #f5f9ff;
+        color: inherit;
         text-align: center;
+        text-decoration: none;
         transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease, background .25s ease;
     }
     .journey-step:hover {
@@ -338,6 +398,14 @@ $serviceLinks = [
         .services-hero p { font-size: 15px; }
         .services-section { padding: 68px 0; }
         .services-title h2 { font-size: 32px; }
+        .service-directory-layout { grid-template-columns: 1fr; gap: 28px; }
+        .service-directory-nav { position: static; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 18px; padding: 0 0 16px; border-bottom: 1px solid #dce7f4; border-left: 0; }
+        .service-directory-nav .nav-label { grid-column: 1 / -1; margin: 0 0 8px; border-radius: 18px; }
+        .service-directory-nav a { padding: 8px 0; }
+        .service-panel-head { min-height: 82px; padding: 18px 20px; }
+        .service-panel-head h3 { font-size: 20px; }
+        .service-panel-body { grid-template-columns: 1fr; gap: 20px; padding: 22px 20px 24px; }
+        .service-panel-meta { padding: 18px 0 0; border-top: 1px solid #dbe7f3; border-left: 0; }
         .journey-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
         .service-directory-card { min-height: 470px; border-radius: 44px 0 44px 0; }
         .service-directory-card .content { right: 10px; bottom: 10px; left: 10px; padding: 20px 18px 18px; border-radius: 28px 0 28px 0; }
@@ -361,23 +429,23 @@ $serviceLinks = [
         <div class="container">
             <div class="services-title center">
                 <span class="sub-title"><i class="fa-solid fa-route"></i> Business Journey</span>
-                <h2>From incorporation to stock market listing.</h2>
-                <p>We support companies at every stage — from incorporation to stock market listing — and scale our team at the client's evolving needs.</p>
+                <h2>Your IPO-readiness journey, built step by step.</h2>
+                <p>From strong foundations to life as a listed company, Finwert helps leadership teams prepare each financial, governance, and strategic milestone.</p>
             </div>
             <div class="journey-strip">
                 <?php foreach ([
-                    ['title' => 'Incorporation', 'icon' => 'fa-building'],
-                    ['title' => 'Growth', 'icon' => 'fa-chart-line'],
-                    ['title' => 'Scaling', 'icon' => 'fa-arrow-up'],
-                    ['title' => 'Fundraising', 'icon' => 'fa-money-bill-wave'],
-                    ['title' => 'Strategic Transactions', 'icon' => 'fa-handshake'],
-                    ['title' => 'Pre-IPO', 'icon' => 'fa-file-lines'],
-                    ['title' => 'Stock Market Listing', 'icon' => 'fa-building-columns'],
+                    ['title' => 'Strengthen Corporate Governance', 'icon' => 'fa-building-columns', 'link' => $serviceLinks['legal-secretarial']],
+                    ['title' => 'Bring Financial Discipline', 'icon' => 'fa-coins', 'link' => $serviceLinks['accounting-financial']],
+                    ['title' => 'Prepare & Restate Financials', 'icon' => 'fa-file-circle-check', 'link' => $serviceLinks['accounting-financial']],
+                    ['title' => 'Identify Risks Early', 'icon' => 'fa-magnifying-glass', 'link' => $serviceLinks['due-diligence']],
+                    ['title' => 'Build an Investor-Ready Business', 'icon' => 'fa-people-group', 'link' => $serviceLinks['virtual-cfo']],
+                    ['title' => 'Plan the Right Capital-Market Strategy', 'icon' => 'fa-bullseye', 'link' => $serviceLinks['growth-capital']],
+                    ['title' => 'Prepare for Life After Listing', 'icon' => 'fa-chart-line', 'link' => $serviceLinks['corporate']],
                 ] as $stage) : ?>
-                    <div class="journey-step">
+                    <a class="journey-step" href="<?php echo htmlspecialchars($stage['link'], ENT_QUOTES, 'UTF-8'); ?>">
                         <span class="journey-step-icon" aria-hidden="true"><i class="fa-solid <?php echo htmlspecialchars($stage['icon'], ENT_QUOTES, 'UTF-8'); ?>"></i></span>
                         <strong><?php echo htmlspecialchars($stage['title'], ENT_QUOTES, 'UTF-8'); ?></strong>
-                    </div>
+                    </a>
                 <?php endforeach; ?>
             </div>
         </div>
@@ -390,25 +458,31 @@ $serviceLinks = [
                 <h2>Explore Finwert services.</h2>
                 <p>Every service links to a detailed page with overview, situations addressed, capabilities, process, deliverables, related services, and FAQs.</p>
             </div>
-            <div class="row g-4">
-                <?php $serviceIndex = 0; foreach ($finwertServices as $slug => $service) : $serviceIndex++; ?>
-                    <div class="col-xl-4 col-md-6">
-                        <a id="<?php echo htmlspecialchars($slug, ENT_QUOTES, 'UTF-8'); ?>" class="service-directory-card" href="<?php echo htmlspecialchars(($serviceLinks[$slug] ?? '#' . $slug), ENT_QUOTES, 'UTF-8'); ?>">
-                            <span class="thumb">
-                                <img src="<?php echo htmlspecialchars($service['thumb'], ENT_QUOTES, 'UTF-8'); ?>" alt="<?php echo htmlspecialchars($service['title'], ENT_QUOTES, 'UTF-8'); ?>">
-                                <span class="icon"><img src="<?php echo htmlspecialchars($service['icon'], ENT_QUOTES, 'UTF-8'); ?>" alt=""></span>
-                            </span>
-                            <span class="card-number"><?php echo str_pad((string) $serviceIndex, 2, '0', STR_PAD_LEFT); ?></span>
-                            <span class="preview-title"><h3><?php echo htmlspecialchars($service['title'], ENT_QUOTES, 'UTF-8'); ?></h3></span>
-                            <span class="content">
-                                <span class="meta"><?php echo htmlspecialchars($service['stage'], ENT_QUOTES, 'UTF-8'); ?></span>
+            <div class="service-directory-layout">
+                <nav class="service-directory-nav" aria-label="Service directory">
+                    <span class="nav-label">Our expertise</span>
+                    <?php foreach ($finwertServices as $slug => $service) : ?>
+                        <a href="#<?php echo htmlspecialchars($slug, ENT_QUOTES, 'UTF-8'); ?>"><?php echo htmlspecialchars($service['title'], ENT_QUOTES, 'UTF-8'); ?></a>
+                    <?php endforeach; ?>
+                </nav>
+                <div class="service-directory-panels">
+                    <?php $serviceIndex = 0; foreach ($finwertServices as $slug => $service) : $serviceIndex++; ?>
+                        <article id="<?php echo htmlspecialchars($slug, ENT_QUOTES, 'UTF-8'); ?>" class="service-panel">
+                            <div class="service-panel-head">
+                                <span class="service-panel-number"><?php echo str_pad((string) $serviceIndex, 2, '0', STR_PAD_LEFT); ?></span>
                                 <h3><?php echo htmlspecialchars($service['title'], ENT_QUOTES, 'UTF-8'); ?></h3>
+                                <span class="service-panel-icon"><img src="<?php echo htmlspecialchars($service['icon'], ENT_QUOTES, 'UTF-8'); ?>" alt="" aria-hidden="true"></span>
+                            </div>
+                            <div class="service-panel-body">
                                 <p><?php echo htmlspecialchars($service['short'], ENT_QUOTES, 'UTF-8'); ?></p>
-                                <span class="explore">View Details <i class="fa-regular fa-arrow-right"></i></span>
-                            </span>
-                        </a>
-                    </div>
-                <?php endforeach; ?>
+                                <div class="service-panel-meta">
+                                    <span><?php echo htmlspecialchars($service['stage'], ENT_QUOTES, 'UTF-8'); ?></span>
+                                    <a href="<?php echo htmlspecialchars(($serviceLinks[$slug] ?? '#' . $slug), ENT_QUOTES, 'UTF-8'); ?>">Explore service</a>
+                                </div>
+                            </div>
+                        </article>
+                    <?php endforeach; ?>
+                </div>
             </div>
         </div>
     </section>

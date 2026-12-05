@@ -76,3 +76,5 @@
 .cfo-process-badges i{color:#b8edff}
 @media(max-width:991px){.cfo-process-layout{grid-template-columns:1fr;gap:28px}.cfo-process-copy{max-width:720px}.cfo-process-visual{width:min(100%,680px);min-height:550px;margin:0 auto}}
 @media(max-width:575px){.cfo-process-section{padding:54px 0 58px}.cfo-process-section h2{font-size:33px}.cfo-process-list details summary{grid-template-columns:48px minmax(0,1fr) 26px;gap:12px;min-height:82px}.cfo-process-icon{width:42px;height:42px;font-size:17px}.cfo-process-icon>span{width:23px;height:23px;font-size:10px}.cfo-process-title{font-size:15px}.cfo-process-list details p{margin:0 8px 19px 60px;font-size:13px}.cfo-process-visual{min-height:425px}.cfo-process-image-back{width:78%;height:330px}.cfo-process-image-front{top:40%;width:65%;height:225px;border-width:5px}.cfo-process-badges{right:0;bottom:0;gap:7px}.cfo-process-badges span{padding:8px 10px;font-size:11px}}
+
+.cfo-diagram-image{display:block;width:100%;max-width:610px;height:auto;margin:20px auto}
