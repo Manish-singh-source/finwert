@@ -2,22 +2,22 @@
 $finwertServices = [
     'startup-solutions' => [
         'title' => 'Startup Solutions',
-        'short' => 'Finance, compliance, and setup support for early-stage companies.',
+        'short' => 'Finance, compliance, and setup support for early-stage businesses.',
         'image' => 'assets/img/myimage/01_startup_solutions_304x150.png',
     ],
     'virtual-cfo' => [
         'title' => 'Virtual CFO Services',
-        'short' => 'CFO-level finance guidance, planning, controls, MIS, compliance, and decision support without building a full internal CFO office.',
+        'short' => 'CFO-level guidance for planning, controls, reporting, and confident decisions.',
         'image' => 'assets/img/myimage/02_virtual_cfo_304x150.png',
     ],
     'debt-fundraising' => [
         'title' => 'Debt Financing',
-        'short' => 'Structured debt support for working capital, expansion, acquisition, and project financing needs.',
+        'short' => 'Structured funding support for working capital and growth plans.',
         'image' => 'assets/img/myimage/03_debt_financing_304x150.png',
     ],
     'growth-capital' => [
         'title' => 'Capital Market, Fundraising & IPO Advisory',
-        'short' => 'Strategic capital raising, equity fundraising, debt financing, IPO readiness, and capital structure advisory for scaling companies.',
+        'short' => 'Fundraising and IPO-readiness guidance for companies ready to scale.',
         'image' => 'assets/img/myimage/04_capital_market_ipo_304x150.png',
     ],
     'accounting-financial' => [
@@ -122,6 +122,22 @@ require __DIR__ . '/includes/header.php';
     .finwert-service-grid .finwert-service-card {
         height: 100%;
         width: 100%;
+    }
+    /* Keep the homepage hero focused: four core services, concise cards, no visual clutter. */
+    .finwert-hero-banner .finwert-service-card {
+        min-height: 300px;
+        padding: 28px 28px 30px;
+    }
+    .finwert-hero-banner .finwert-card-image { display: none; }
+    .finwert-hero-banner .finwert-service-card h3 {
+        font-size: 20px;
+        font-weight: 700;
+        line-height: 1.28;
+    }
+    .finwert-hero-banner .finwert-service-card p {
+        font-size: 15px;
+        font-weight: 500;
+        line-height: 1.6;
     }
     .finwert-cofounder-section {
         --cofounder-ice: #d9ebff;
@@ -346,7 +362,7 @@ require __DIR__ . '/includes/header.php';
                             class="finwert-typing-text" data-typing-phrases="To Grow Your Business|From Incorporation To Listing|To Raise Debt Or Equity Funds|As Your Finance Co-Founder"
                             aria-live="polite">To Grow Your Business</span></h1>
                     <p class="finwert-hero-subtitle" data-sal="slide-up" data-sal-duration="900" data-sal-delay="150"
-                        data-sal-easing="ease-in-out">We work as your Finance Co-Founder. We support companies at every stage — from incorporation to stock market listing — and scale our team at the client's evolving needs.</p>
+                        data-sal-easing="ease-in-out">Your Finance Co-Founder for every stage of growth — from incorporation to IPO readiness.</p>
                     <div class="finwert-trust-row" data-sal="slide-up" data-sal-duration="900" data-sal-delay="200"
                         data-sal-easing="ease-in-out">
                         <div class="finwert-trust-item"><span><i class="fa-solid fa-shield-halved"></i></span>Finance Co-Founder Mindset</div>
@@ -387,25 +403,6 @@ require __DIR__ . '/includes/header.php';
                     </div>
                 </div>
 
-                <div class="finwert-stats-strip" data-sal="slide-up" data-sal-duration="900" data-sal-delay="180"
-                    data-sal-easing="ease-in-out">
-                    <div class="finwert-stat">
-                        <span class="finwert-stat-icon"><i class="fa-solid fa-users"></i></span>
-                        <div><strong><span class="counter">1000</span>+</strong><p>Clients Served</p><small>Across diverse industries</small></div>
-                    </div>
-                    <div class="finwert-stat">
-                        <span class="finwert-stat-icon"><i class="fa-solid fa-user-group"></i></span>
-                        <div><strong><span class="counter">100</span>+</strong><p>Team Members</p><small>Expertise across finance &amp; advisory</small></div>
-                    </div>
-                    <div class="finwert-stat">
-                        <span class="finwert-stat-icon"><i class="fa-solid fa-award"></i></span>
-                        <div><strong><span class="counter">98</span>%</strong><p>Client Retention</p><small>Built on trust &amp; results</small></div>
-                    </div>
-                    <div class="finwert-stat">
-                        <span class="finwert-stat-icon"><i class="fa-solid fa-shield-halved"></i></span>
-                        <div><strong><span class="counter">15</span>+</strong><p>Years of Excellence</p><small>Delivering lasting value</small></div>
-                    </div>
-                </div>
             </div>
         </section>
 

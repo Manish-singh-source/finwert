@@ -336,7 +336,7 @@ $serviceLinks = [
         display: inline-block;
         line-height: 1;
     }
-    .journey-strip { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 16px; }
+    .journey-strip { display: grid; max-width: 1208px; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; margin: 0 auto; }
     .journey-step {
         display: flex;
         min-height: 166px;
@@ -436,11 +436,10 @@ $serviceLinks = [
                 <?php foreach ([
                     ['title' => 'Strengthen Corporate Governance', 'icon' => 'fa-building-columns', 'link' => $serviceLinks['legal-secretarial']],
                     ['title' => 'Bring Financial Discipline', 'icon' => 'fa-coins', 'link' => $serviceLinks['accounting-financial']],
-                    ['title' => 'Prepare & Restate Financials', 'icon' => 'fa-file-circle-check', 'link' => $serviceLinks['accounting-financial']],
                     ['title' => 'Identify Risks Early', 'icon' => 'fa-magnifying-glass', 'link' => $serviceLinks['due-diligence']],
-                    ['title' => 'Build an Investor-Ready Business', 'icon' => 'fa-people-group', 'link' => $serviceLinks['virtual-cfo']],
+                    ['title' => 'Prepare & Restate Financials', 'icon' => 'fa-file-circle-check', 'link' => $serviceLinks['accounting-financial']],
                     ['title' => 'Plan the Right Capital-Market Strategy', 'icon' => 'fa-bullseye', 'link' => $serviceLinks['growth-capital']],
-                    ['title' => 'Prepare for Life After Listing', 'icon' => 'fa-chart-line', 'link' => $serviceLinks['corporate']],
+                    ['title' => 'IPO Listing', 'icon' => 'fa-chart-line', 'link' => $serviceLinks['corporate']],
                 ] as $stage) : ?>
                     <a class="journey-step" href="<?php echo htmlspecialchars($stage['link'], ENT_QUOTES, 'UTF-8'); ?>">
                         <span class="journey-step-icon" aria-hidden="true"><i class="fa-solid <?php echo htmlspecialchars($stage['icon'], ENT_QUOTES, 'UTF-8'); ?>"></i></span>
